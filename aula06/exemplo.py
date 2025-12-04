@@ -34,10 +34,11 @@
 
 
 # Variável acumuladora      obs:criar variavel do lado de fora e por valor nela
-# total = 0        #variável inicializada - por um valor dentro da variável
+total = 0        #variável inicializada - por um valor dentro da variável
     
-# for n in range(5):   # 0,1,2,3,4(o conjunto é 5, o 0 entra na contagem) - lemos, para cada elemento do meu conjunto (for n in)
-#     numero = float(input('Informe o valor da venda: '))
-#     total = total + numero
+for n in range(5):   # 0,1,2,3,4(o conjunto é 5, o 0 entra na contagem) - lemos, para cada elemento do meu conjunto (for n in)
+    numero = float(input('Informe o valor da venda: '))
+    total = total + numero
 
-# print(f'O total é {total}')
+
+print(f'A soma é: {total:.2f}')
